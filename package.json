@@ -93,7 +93,7 @@
   "unpkg": "dist/axios.min.js",
   "typings": "./index.d.ts",
   "dependencies": {
-    "follow-redirects": "^1.15.4",
+    "follow-redirects": ">=1.16.3",
     "form-data": "^4.0.4",
     "proxy-from-env": "^1.1.0"
   },
@@ -102,5 +102,11 @@
       "path": "./dist/axios.min.js",
       "threshold": "5kB"
     }
-  ]
+  ],
+  "overrides": {
+    "follow-redirects": ">=1.16.3"
+  },
+  "resolutions": {
+    "follow-redirects": ">=1.16.3"
+  }
 }
